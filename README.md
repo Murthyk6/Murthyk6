@@ -121,7 +121,7 @@ available:  true
 
 ## `$ git log --experience`
 
-### 🏢 Ubona Technologies &nbsp;·&nbsp; DevOps Engineer &nbsp;·&nbsp; Oct 2024 – Present
+### 🏢 Ubona Technologies &nbsp;·&nbsp; Site Reliability Engineer &nbsp;·&nbsp; Nov 2024 – Present
 
 > Building and operating production-grade cloud infrastructure for real-time SIP/telecom, payments and AI inference systems.
 
@@ -146,14 +146,18 @@ available:  true
 
 ---
 
-### 🏢 MountBlue Technologies &nbsp;·&nbsp; Software Engineer (Backend / DevOps) &nbsp;·&nbsp; Jul 2023 – Oct 2024
+### 🏢 MountBlue Technologies &nbsp;·&nbsp; DevOps Engineer &nbsp;·&nbsp; Sep 2023 – Nov 2024
 
-> Bridging backend engineering with cloud infrastructure in a full-stack DevOps role.
+> Building and automating AWS infrastructure and deployment workflows.
 
-- ⚙️ Developed backend services with **Java, Spring Boot, PostgreSQL**
 - 🏗️ Provisioned AWS infra with **reusable Terraform modules** — **70% faster** environment setup
-- 🔄 Implemented **blue-green deployments** for zero-downtime production releases
-- 🐳 Containerized applications with **Docker** and standardized dev/staging workflows
+- 🔄 Built CI/CD pipelines and **blue-green deployments** for zero-downtime production releases
+- 🐳 Containerized applications with **Docker** and supported **ECS-based deployments**
+- 🐧 Managed Linux servers, VPC networking, load balancers, EC2/EBS/S3, and automated ops with **Bash + AWS Lambda**
+
+### 🏢 MountBlue Technologies &nbsp;·&nbsp; Software Developer Intern &nbsp;·&nbsp; Jul 2023 – Sep 2023
+
+- ⚙️ Developed backend services and REST APIs with **Java, Spring Boot, Spring Data JPA, Spring Security**
 
 ---
 

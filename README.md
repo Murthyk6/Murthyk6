@@ -20,14 +20,16 @@
 ```yaml
 name:       K Narayana Murthy
 role:       DevOps / SRE Engineer
-experience: 2+ years
+experience: 3+ years
 location:   Bangalore, India
 current:    Ubona Technologies
 focus:
-  - Cloud Infrastructure (AWS + Terraform)
+  - Cloud Infrastructure (AWS + Terraform, ECS Fargate, Graviton/ARM)
   - Kubernetes Platforms (ECS → EKS)
   - CI/CD Pipelines (GitLab CI, Jenkins)
-  - Production Observability (Prometheus + Grafana)
+  - Production Observability (Prometheus, Loki, Grafana, Vector)
+  - AI/LLM Inference Infrastructure Monitoring (GPU fleets)
+  - Real-time Telecom Reliability (SIP / Asterisk / WebRTC)
   - Reliability Engineering & Toil Reduction
 available:  true
 ```
@@ -42,9 +44,11 @@ available:  true
 |---|---|
 | 🚀 Release Frequency | **3x improvement** via CI/CD automation |
 | ✅ Service Availability | **99.9%** across production workloads |
-| 💰 Cloud Cost Reduction | **~20%** through infra optimization |
+| 💰 Cloud Cost Reduction | **~20%** through right-sizing & ARM/Graviton migration |
 | ⚙️ Manual Ops Eliminated | **90%** via Keycloak + PAM automation |
 | ⚡ Infra Setup Time | **70% faster** with reusable Terraform modules |
+| 🛠️ Fleet Remediation | **175+ EC2 instances** restored to SSM management |
+| 📡 Unified Observability | Logs + metrics across **cloud, datacenter & GPU fleets** |
 
 </div>
 
@@ -57,10 +61,13 @@ available:  true
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![ECS Fargate](https://img.shields.io/badge/ECS_Fargate-FF9900?style=flat-square&logo=amazonecs&logoColor=white)
 ![EKS](https://img.shields.io/badge/EKS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
 ![S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
 ![CloudFront](https://img.shields.io/badge/CloudFront-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![SSM](https://img.shields.io/badge/Systems_Manager-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Graviton](https://img.shields.io/badge/Graviton_ARM64-FF9900?style=flat-square&logo=arm&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP_GKE-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
 **Containers & Orchestration**
@@ -75,21 +82,39 @@ available:  true
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![Bitbucket](https://img.shields.io/badge/Bitbucket_Pipelines-0052CC?style=flat-square&logo=bitbucket&logoColor=white)
 ![CodePipeline](https://img.shields.io/badge/AWS_CodePipeline-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Nexus](https://img.shields.io/badge/Nexus_Repository-1B1C30?style=flat-square&logo=sonatype&logoColor=white)
 
 **Observability & SRE**
 
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Loki](https://img.shields.io/badge/Loki-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Vector](https://img.shields.io/badge/Vector-000000?style=flat-square&logo=datadog&logoColor=white)
+![Fluent Bit](https://img.shields.io/badge/Fluent_Bit-49BDA5?style=flat-square&logo=fluentbit&logoColor=white)
 ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazonaws&logoColor=white)
+
+**Telecom & Real-time**
+
+![Asterisk](https://img.shields.io/badge/Asterisk_PJSIP-F68F1E?style=flat-square&logo=asterisk&logoColor=white)
+![SIP](https://img.shields.io/badge/SIP_/_RTP-0A66C2?style=flat-square&logo=webrtc&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC_/_TURN-333333?style=flat-square&logo=webrtc&logoColor=white)
+
+**Security**
+
+![DefectDojo](https://img.shields.io/badge/DefectDojo-4A90D9?style=flat-square&logo=owasp&logoColor=white)
+![Dependency-Track](https://img.shields.io/badge/Dependency--Track-000000?style=flat-square&logo=owasp&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
 
 **Networking & Programming**
 
 ![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell_Scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
@@ -98,15 +123,25 @@ available:  true
 
 ### 🏢 Ubona Technologies &nbsp;·&nbsp; DevOps Engineer &nbsp;·&nbsp; Oct 2024 – Present
 
-> Building and operating production-grade cloud infrastructure for real-time SIP/telecom systems.
+> Building and operating production-grade cloud infrastructure for real-time SIP/telecom, payments and AI inference systems.
 
-- 🔧 Automated multi-environment **AWS infrastructure with Terraform** (HA, multi-AZ)
+**Infrastructure & Delivery**
+- 🔧 Automated multi-environment **AWS infrastructure with Terraform** (HA, multi-AZ) — ECS Fargate services, ALB/CloudFront routing, SSM-driven app config
 - 🚀 Built **GitLab CI + Jenkins pipelines** with zero-downtime deploys — **3x release frequency**
 - ☸️ Operated **Kubernetes workloads** (rolling updates, probes, resource limits); led **ECS → EKS migration**
-- 📊 Built **Prometheus + Grafana observability** with custom **RTP/RTCP exporters** (packet loss, jitter, latency)
-- 🛡️ Implemented **AWS Lambda deployment guardrails** blocking deploys during critical business hours
-- 🌐 Engineered **NGINX ingress** for low-latency SIP traffic routing and rate limiting
-- 🔐 Built **Keycloak + PAM access automation**, eliminating **90% of manual ops**
+- 🛡️ Implemented **deployment guardrails** (AWS Lambda + CI) enforcing maintenance windows for production applies
+- 🔄 Migrated **Nexus and GitLab Runners to Graviton ARM64**, resolving JDK/Maven cross-architecture issues
+
+**Observability**
+- 📊 Built a **centralized logging & metrics platform** (Prometheus, Loki, Grafana, Vector, Fluent Bit) spanning AWS fleets, bare-metal datacenter servers and **GPU-based LLM/TTS/ASR inference hosts**
+- 🔊 Built **custom RTP/RTCP exporters** (packet loss, jitter, latency) for real-time voice monitoring
+- 📈 Delivered dashboards & **alerting-as-code** for dialer, telephony, JVM and inference workloads; tuned Loki limits and memory to stabilise the platform under growing load
+
+**Reliability & Operations**
+- 🛠️ Remediated **SSM Agent registration across 175+ EC2 instances** (IAM, proxy, systemd) with idempotent fleet scripts
+- 🚨 Led production incident investigations — callback **retry storms** (proposed circuit-breaker/backoff), **WebRTC TURN outages**, service startup failures
+- 🌐 Engineered **NGINX** for low-latency traffic routing and rate limiting, including zero-downtime source upgrades
+- 🔐 Built **Keycloak + PAM access automation**, eliminating **90% of manual ops**; deployed **DefectDojo + Dependency-Track** for vulnerability management
 - 💰 Reduced cloud costs by **~20%** through right-sizing and workflow optimization
 
 ---
@@ -128,6 +163,26 @@ available:  true
 <tr>
 <td width="50%" valign="top">
 
+**📡 Hybrid Observability Platform**
+
+Unified log & metrics pipeline shipping from cloud, bare-metal datacenter and GPU inference servers into a central Loki/Prometheus/Grafana stack — standardized labels, per-app configs, secured ingestion endpoint and alerting-as-code.
+
+`Vector` `Fluent Bit` `Loki` `Prometheus` `Grafana`
+
+</td>
+<td width="50%" valign="top">
+
+**🤖 LLM Inference Observability**
+
+Monitoring for GPU hosts (H100 / H200 / L40S) serving vLLM, TTS and ASR workloads — request rates, latency, rejections and per-model dashboards.
+
+`vLLM` `Vector` `Loki` `Prometheus` `Grafana`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 **📊 SIP Usage Portal**
 
 Centralized telecom analytics portal tracking DID usage, cost, and DND complaints across TATA, Airtel & Jio. React dashboard with time-series charts and anomaly detection.
@@ -137,11 +192,11 @@ Centralized telecom analytics portal tracking DID usage, cost, and DND complaint
 </td>
 <td width="50%" valign="top">
 
-**🛡️ Deployment Guardrails**
+**🔊 Voice Observability**
 
-AWS Lambda automation integrated into GitLab CI / Jenkins to block deployments during peak business hours — preventing production incidents before they happen.
+Custom Prometheus exporters for RTP/RTCP metrics (packet loss, jitter, latency) enabling real-time SIP voice traffic monitoring at scale.
 
-`AWS Lambda` `GitLab CI` `Jenkins`
+`Prometheus` `Grafana` `SIP/RTP`
 
 </td>
 </tr>
@@ -157,11 +212,11 @@ Full container platform migration including Helm chart authoring, ingress setup,
 </td>
 <td width="50%" valign="top">
 
-**🔊 Voice Observability**
+**🛡️ Deployment Guardrails**
 
-Custom Prometheus exporters for RTP/RTCP metrics (packet loss, jitter, latency) enabling real-time SIP voice traffic monitoring at scale.
+Automation integrated into GitLab CI / Jenkins to block deployments outside approved maintenance windows — preventing production incidents before they happen.
 
-`Prometheus` `Grafana` `SIP/RTP`
+`AWS Lambda` `GitLab CI` `Jenkins` `Terraform`
 
 </td>
 </tr>
